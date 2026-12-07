@@ -1,17 +1,20 @@
-﻿# ⚡ VeloxCore v2.1 PRO
+# ⚡ VeloxCore v2.1 PRO
 
 **أداة تحسين أداء ويندوز والألعاب المدعومة بالذكاء الاصطناعي المحلي (Ollama + Orus)**  
-*AI-Powered Windows Gaming & Performance Optimizer*
+*AI-Powered Windows Gaming & Performance Optimizer — Official Release Hub*
 
 ---
 
-## 📥 التحميل المباشر (Download)
+## 📥 التحميل الرسمي (Official Download)
 
 حمّل أحدث نسخة موقّعة رقمياً من صفحة [**Releases**](../../releases/latest):
 
 | الملف | الإصدار | التوقيع الرقمي | رمز التحقق `SHA-256` |
 |---|---|---|---|
 | **VeloxCore_v2.1_Setup.exe** | `v2.1 PRO` | Authenticode SHA-256 + DigiCert Timestamp | `3872BA19D42D81C8A4D9095232DFCDC2125B8C572F0E031AC818E961FEFA81E2` |
+
+🛒 **الترخيص الرسمي مدى الحياة (PRO):** [Gumroad Official Store](https://khalidalanzi.gumroad.com/l/veloxcore-pro)  
+🌐 **الموقع الرسمي:** [veloxcore-app.netlify.app](https://veloxcore-app.netlify.app)
 
 ---
 
@@ -33,18 +36,13 @@
 - **مزامنة ثنائية الاتجاه مع خطط طاقة ويندوز** عبر Win32 API خلال `1.19ms`.
 - **نسخ احتياطي واستعادة بملف واحد (`.velox`)** بدون تسريب أي مفاتيح API.
 - **بطاقة مقارنة الأداء قبل/بعد (1200×630 PNG)** جاهزة للمشاركة.
-- فحص شامل لـ **98 وحدة برمجية** و **110/110 اختبار آلي** بدون أخطاء أو ثغرات حرجة.
+- آمن 100% مع أنظمة مكافحة الغش (**Anti-Cheat Safe** — لا يحقن ملفات داخل الألعاب).
 
 ---
 
-## 📂 محتويات المستودع
+## 🔒 حقوق الملكية والترخيص (License)
 
-- `VeloxCore_v21_AI_Extension.py` — توسعة الذكاء الاصطناعي v2.1 (Voice Barge-In, HUD AI Indicator, User Preference Memory, `.velox` Backup, Share Card).
-- `VeloxCore_v21_patch.iss` — سكربت بناء المثبّت (Inno Setup 6).
-- `sign_veloxcore.ps1` — سكربت التوقيع الرقمي (Authenticode SHA-256 + RFC 3161 Timestamp).
-- `repack_splash.py` & `inject_ai_hook.py` — أدوات حزم شاشة البداية وحقن التوسعة.
-- `splash_v21.png` & `app_icon.ico` — الهوية البصرية لـ VeloxCore v2.1 PRO.
+هذا البرنامج **مغلق المصدر ومحمي بالكامل بحقوق الملكية الفكرية** (**All Rights Reserved** — راجع ملف [`LICENSE`](LICENSE)). يُمنع فك التجميع أو تعديل الحماية أو إعادة توزيع نسخ غير رسمية.
 
----
-
-> **متطلبات التشغيل:** Windows 10 / 11 (64-bit) • يُنصح بتثبيت [Ollama](https://ollama.com/) مع نموذج `qwen2.5:7b` لتفعيل الذكاء المحلي الكامل.
+> **متطلبات التشغيل:** Windows 10 / 11 (64-bit) • يُنصح بتثبيت [Ollama](https://ollama.com/) مع نموذج `qwen2.5:7b` لتفعيل الذكاء المحلي الكامل.  
+> **الدعم الفني:** `woe.1@hotmail.com`
