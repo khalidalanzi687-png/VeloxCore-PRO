@@ -35,7 +35,7 @@
 ## ⬇️ التحميل والتحقق (Download & Verification)
 - **صفحة التحميل المباشر:** [VeloxCore v2.2 PRO Releases](https://github.com/khalidalanzi687-png/VeloxCore-PRO/releases/latest)
 - **اسم ملف التثبيت:** `VeloxCore_v2.2_Setup.exe`
-- **بصمة التحقق (SHA-256):** `8600363E482AF52BAED87C1226EBE74609148EB4FBA369AA4E0C80439FF56C54`
+- **بصمة التحقق (SHA-256):** `9BC0B0E42B83F33BA4DF08A341CFFBF6B77E106A0CC95D9E8BBB87866846FDB0`
 - **الموقع الرسمي:** https://veloxcore-app.netlify.app
 
 ---
