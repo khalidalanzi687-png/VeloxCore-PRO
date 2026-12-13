@@ -1,48 +1,44 @@
-# ⚡ VeloxCore v2.1 PRO
+<div align="center">
 
-**أداة تحسين أداء ويندوز والألعاب المدعومة بالذكاء الاصطناعي المحلي (Ollama + Orus)**  
-*AI-Powered Windows Gaming & Performance Optimizer — Official Release Hub*
+# ⚡ VeloxCore v2.2 PRO
+### برنامج تسريع ويندوز 11 / 10 والألعاب ورفع الفريمات — Windows 11/10 Gaming & Low-Latency Optimizer
 
----
+[![Official Release](https://img.shields.io/badge/Release-v2.2%20PRO-38BDF8?style=for-the-badge)](https://github.com/khalidalanzi687-png/VeloxCore-PRO/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=for-the-badge)](https://github.com/khalidalanzi687-png/VeloxCore-PRO/releases/latest)
+[![Signed](https://img.shields.io/badge/Authenticode-SHA--256%20Signed-10B981?style=for-the-badge)](https://github.com/khalidalanzi687-png/VeloxCore-PRO/releases/latest)
 
-## 📥 التحميل الرسمي (Official Download)
+**[⬇️ تحميل الإصدار الرسمي VeloxCore v2.2 PRO](https://github.com/khalidalanzi687-png/VeloxCore-PRO/releases/latest)** • **[🌐 الموقع الرسمي](https://veloxcore-app.netlify.app)** • **[🛒 ترخيص PRO مدى الحياة](https://khalidalanzi.gumroad.com/l/veloxcore-pro)**
 
-حمّل أحدث نسخة موقّعة رقمياً من صفحة [**Releases**](../../releases/latest):
-
-| الملف | الإصدار | التوقيع الرقمي | رمز التحقق `SHA-256` |
-|---|---|---|---|
-| **VeloxCore_v2.1_Setup.exe** | `v2.1 PRO` | Authenticode SHA-256 + DigiCert Timestamp | `3872BA19D42D81C8A4D9095232DFCDC2125B8C572F0E031AC818E961FEFA81E2` |
-
-🛒 **الترخيص الرسمي مدى الحياة (PRO):** [Gumroad Official Store](https://khalidalanzi.gumroad.com/l/veloxcore-pro)  
-🌐 **الموقع الرسمي:** [veloxcore-app.netlify.app](https://veloxcore-app.netlify.app)
+</div>
 
 ---
 
-## ✨ أبرز المميزات (Key Features)
+## 🎯 ما هو VeloxCore v2.2 PRO؟
+**VeloxCore v2.2 PRO** هو أداة احترافية شاملة لـ **تسريع ويندوز 11 و 10، رفع الفريمات (FPS)، خفض البنق (Ping) وتقليل التقطيع (Micro-Stutter)** بضغطة زر واحدة، مع **مساعد ذكاء اصطناعي صوتي عربي مدمج** وتوافق 100% مع جميع أنظمة مكافحة الغش (`Vanguard`, `EasyAntiCheat`, `BattlEye`, `Ricochet`).
 
-### 🖥️ الشريط العائم المنبثق (Transparent Screen-Edge Pop-Out HUD)
-- تصميم شفاف منبثق من حافة الشاشة دون حجب اللعب.
-- يعرض جميع القراءات الحية: `FPS`, `CPU % / °C`, `GPU % / °C`, `RAM %`, `Ping (MS)`, `NET ↓`, `SESSION`, `TMR`, وحالة الذكاء `AI`.
-- لوحة إعدادات داخلية متكاملة للشريط العائم (`⚙️ إعدادات الشريط`) + مؤشر ذكاء تفاعلي قابل للنقر (`Alt+V`).
-
-### 🤖 منظومة الذكاء الاصطناعي (Ollama `qwen2.5:7b` + Google `Orus`)
-- **بث حي ونطق فوري جملة بجملة** مع ميزة **مقاطعة الصوت الفورية (Voice Barge-In)**.
-- **كلمة التنبيه (`«يا فيلوكس»`)** واختصار التحدث السريع **`Alt+V`**.
-- **ذاكرة تفضيلات دائمة للمستخدم** وذاكرة مخصصة لكل لعبة + تقرير تلقائي بعد انتهاء اللعب.
-- **حارس حراري استباقي** + **طبيب الأعطال والتقطيع** (قراءة Event Viewer) + **مدرب إعدادات الجرافيك الذكي** (`.ini` مع نسخ احتياطي `.velox.bak`).
-- **الأوامر المركّبة** (تنفيذ عدة أوامر بجملة واحدة) + **روتينات ذكية مخصصة**.
-
-### ⚡ الأداء والاستقرار والأمان
-- **مزامنة ثنائية الاتجاه مع خطط طاقة ويندوز** عبر Win32 API خلال `1.19ms`.
-- **نسخ احتياطي واستعادة بملف واحد (`.velox`)** بدون تسريب أي مفاتيح API.
-- **بطاقة مقارنة الأداء قبل/بعد (1200×630 PNG)** جاهزة للمشاركة.
-- آمن 100% مع أنظمة مكافحة الغش (**Anti-Cheat Safe** — لا يحقن ملفات داخل الألعاب).
+**VeloxCore v2.2 PRO** is a flagship Windows 10/11 (x64) gaming, network, and low-latency performance optimizer featuring one-click **Alienware Sapphire BOOST**, a 9-layer parallel Windows & Internet turbo engine (`Google BBR v2`, `MSI Mode`, `Core 0 / X3D isolation`), 2026 upscaler diagnostics (`DLSS 4`, `FSR 4`, `XeSS 2`, `DirectStorage`), and a built-in Arabic AI Voice Assistant.
 
 ---
 
-## 🔒 حقوق الملكية والترخيص (License)
+## 🚀 أبرز الميزات والترقيات في v2.2 PRO
 
-هذا البرنامج **مغلق المصدر ومحمي بالكامل بحقوق الملكية الفكرية** (**All Rights Reserved** — راجع ملف [`LICENSE`](LICENSE)). يُمنع فك التجميع أو تعديل الحماية أو إعادة توزيع نسخ غير رسمية.
+| القسم | الميزات الأساسية |
+| :--- | :--- |
+| **⚡ زر BOOST والتسريع الشامل (9 طبقات متوازية)** | تفعيل فوري وصامت لخوارزمية **Google BBR v2**، إلغاء تأخير واجهة وإقلاع ويندوز، تثبيت النواة في الرام، تسريع **NTFS SSD**، ورفع قيود الشبكة + **DNS-over-HTTPS (DoH)**. |
+| **🔧 تقنيات 2026 للعتاد والألعاب** | تفعيل **MSI Mode** (GPU/NIC/USB) لخفض DPC Latency، تعطيل توفير طاقة كرت الشبكة (`EEE / Interrupt Moderation`)، إيقاف عبء **Windows Recall & Copilot**، وعزل **Core 0** وتوجيه أنوية **AMD X3D / Intel P-Core**. |
+| **🎮 الرسوميات والمكتبات الحديثة** | فحص **DLSS 4 (Transformer) / AMD FSR 4 / Intel XeSS 2 / DirectStorage**، قاعدة **Smart MPO** لويندوز 11 24H2/25H2، جاهزية **NVIDIA Reflex 2**، مدير **OptiScaler** الآمن، وتحديثات `.NET 10 LTS` و `Java 25 LTS` و `NVIDIA App`. |
+| **🎙️ المساعد الصوتي الذكي AI (عربي)** | صوت رجالي سعودي مجاني بلا حدود + صوت محلي بدون إنترنت + مقاطعة فورية (Barge-In) + **29 أمراً فورياً** للتحكم بالبرنامج وتشغيل الألعاب وتحسين الجهاز. |
+| **🛡️ الأمان والاسترجاع (VeloxCore Shield)** | نقاط استعادة تلقائية، توافق 100% مع أنظمة مكافحة الغش، توقيع رقمي **Authenticode SHA-256**، وتحقق تشفيري `WinVerifyTrust`. |
 
-> **متطلبات التشغيل:** Windows 10 / 11 (64-bit) • يُنصح بتثبيت [Ollama](https://ollama.com/) مع نموذج `qwen2.5:7b` لتفعيل الذكاء المحلي الكامل.  
-> **الدعم الفني:** `woe.1@hotmail.com`
+---
+
+## ⬇️ التحميل والتحقق (Download & Verification)
+- **صفحة التحميل المباشر:** [VeloxCore v2.2 PRO Releases](https://github.com/khalidalanzi687-png/VeloxCore-PRO/releases/latest)
+- **اسم ملف التثبيت:** `VeloxCore_v2.2_Setup.exe`
+- **بصمة التحقق (SHA-256):** `8600363E482AF52BAED87C1226EBE74609148EB4FBA369AA4E0C80439FF56C54`
+- **الموقع الرسمي:** https://veloxcore-app.netlify.app
+
+---
+
+## 📄 License
+Proprietary software — All Rights Reserved © Khalid-Alanzi. See [LICENSE](LICENSE).
